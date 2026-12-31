@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover thoughtfully selected handbags, backpacks and travel bags at CI ELEGANCE.">
+  <title>CI ELEGANCE — Carry Your Confidence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#191817;--muted:#77716b;--cream:#f7f4ef;--paper:#fffdfa;--gold:#b69a68;--line:#e9e3da;--dark:#25221f;--shadow:0 18px 55px #2b21151a}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}button,input{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.announcement{background:var(--dark);color:#fff;text-align:center;padding:9px 15px;font-size:11px;letter-spacing:1.7px;text-transform:uppercase}
+    header{position:sticky;top:0;z-index:20;background:#fffdfaeb;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:78px;max-width:1240px;margin:auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between;gap:25px}.logo{font-family:"Playfair Display",serif;font-size:25px;letter-spacing:3px;font-weight:700;white-space:nowrap}.logo span{color:var(--gold)}.navlinks{display:flex;gap:29px;align-items:center}.navlinks a,.navlinks button{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:#4d4944;background:none;border:0;padding:10px 0;position:relative}.navlinks a:after,.navlinks button:after{content:"";position:absolute;bottom:2px;left:0;width:0;height:1px;background:var(--gold);transition:width .3s}.navlinks a:hover:after,.navlinks button:hover:after{width:100%}.actions{display:flex;gap:17px;align-items:center}.icon-btn{border:0;background:none;padding:7px;position:relative;color:var(--ink)}.icon-btn svg{width:20px;height:20px;display:block}.count{position:absolute;top:-2px;right:-4px;background:var(--gold);color:white;border-radius:50%;font-size:9px;min-width:16px;height:16px;display:grid;place-items:center}.menu-btn{display:none}
+    .hero{min-height:620px;background:linear-gradient(90deg,#171614d9 0%,#17161470 48%,#17161408 100%),url('https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=2000&q=85') center/cover;display:flex;align-items:center;color:white}.hero-inner{max-width:1240px;width:100%;margin:auto;padding:90px 28px;animation:rise .9s both}.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:700}.hero h1{font:600 clamp(48px,7vw,83px)/1.05 "Playfair Display",serif;max-width:650px;margin:20px 0}.hero p{max-width:450px;color:#eee9e2;line-height:1.8;font-size:14px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:white;border:1px solid var(--ink);padding:15px 25px;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;transition:.3s}.btn:hover{background:var(--gold);border-color:var(--gold);transform:translateY(-2px)}.btn.light{background:white;color:var(--ink);border-color:white;margin-top:22px}.btn.outline{background:transparent;color:var(--ink)}.btn.outline:hover{color:white}
+    .benefits{display:grid;grid-template-columns:repeat(3,1fr);max-width:1100px;margin:auto;padding:27px 20px;border-bottom:1px solid var(--line);text-align:center}.benefits div{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#615b54}.benefits strong{display:block;font-size:12px;color:var(--ink);margin-bottom:5px}
+    section.content{max-width:1240px;margin:auto;padding:95px 28px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:35px}.section-head h2,.story h2{font:600 clamp(32px,4vw,46px)/1.1 "Playfair Display",serif;margin:10px 0}.section-head p{font-size:13px;color:var(--muted);margin:0}.tabs{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 30px}.tab{background:transparent;border:1px solid var(--line);padding:10px 17px;font-size:10px;letter-spacing:1.1px;text-transform:uppercase;color:#655f58;transition:.25s}.tab:hover,.tab.active{background:var(--ink);border-color:var(--ink);color:#fff}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}.product{min-width:0;animation:fadeUp .5s both}.photo{height:310px;background:var(--cream);position:relative;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;transition:transform .65s cubic-bezier(.2,.7,.2,1)}.product:hover .photo img{transform:scale(1.07)}.tag{position:absolute;top:13px;left:13px;background:#fff;padding:7px 10px;font-size:9px;letter-spacing:1px;text-transform:uppercase}.heart{position:absolute;top:10px;right:10px;border:0;background:#fff;border-radius:50%;width:34px;height:34px;font-size:17px;transition:.2s}.heart.active{color:#b34d4d}.quick{position:absolute;bottom:12px;left:12px;right:12px;opacity:0;transform:translateY(10px);transition:.3s}.product:hover .quick{opacity:1;transform:translateY(0)}.quick button{width:100%;border:0;background:#fff;padding:13px;font-size:10px;letter-spacing:1.3px;text-transform:uppercase}.product-info{padding:15px 1px}.product-info h3{font-size:13px;font-weight:500;margin:0 0 7px}.product-info p{font-size:12px;color:var(--muted);margin:0}.price{font-size:13px;font-weight:700;color:var(--ink);margin-top:9px}.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:50px}
+    .story-wrap{background:var(--cream)}.story{max-width:1240px;margin:auto;padding:90px 28px;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.story-img{height:480px;overflow:hidden}.story-img img{width:100%;height:100%;object-fit:cover}.story p{font-size:14px;line-height:1.9;color:var(--muted);max-width:490px}.story .btn{margin-top:15px}.quote{background:#282522;color:white;text-align:center;padding:75px 25px}.quote blockquote{font:500 clamp(24px,3vw,38px)/1.4 "Playfair Display",serif;max-width:800px;margin:18px auto}.quote span{font-size:10px;letter-spacing:2px;color:#c6ae82;text-transform:uppercase}
+    .newsletter{background:#eae4da;text-align:center;padding:70px 20px}.newsletter h2{font:600 38px "Playfair Display",serif;margin:0 0 10px}.newsletter p{font-size:13px;color:var(--muted)}.signup{display:flex;max-width:440px;margin:25px auto 0}.signup input{flex:1;min-width:0;padding:15px;border:1px solid #d5cbbb;background:#fff;outline:none}.signup button{border:0;background:var(--ink);color:white;padding:0 20px;font-size:10px;letter-spacing:1px;text-transform:uppercase}
+    footer{background:#211f1c;color:#f6f2ec;padding:55px 28px 25px}.footer-inner{max-width:1184px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px}.footer-brand p{max-width:290px;color:#aaa39a;font-size:12px;line-height:1.8}.footer-col h4{font-size:10px;letter-spacing:1.7px;text-transform:uppercase;color:#c5aa7a;margin:7px 0 18px}.footer-col a{display:block;color:#c7c1b9;font-size:12px;margin:12px 0}.footer-col a:hover{color:white}.copyright{max-width:1184px;margin:40px auto 0;padding-top:20px;border-top:1px solid #45413b;color:#918a80;font-size:10px;display:flex;justify-content:space-between}
+    .overlay{position:fixed;inset:0;background:#15120fc2;z-index:50;opacity:0;visibility:hidden;transition:.3s}.overlay.show{opacity:1;visibility:visible}.drawer{position:fixed;right:0;top:0;height:100%;width:min(440px,100%);background:var(--paper);z-index:51;transform:translateX(105%);transition:transform .4s cubic-bezier(.2,.7,.2,1);padding:25px;display:flex;flex-direction:column}.drawer.show{transform:translateX(0)}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px}.drawer-head h3{font:600 25px "Playfair Display",serif;margin:0}.close{border:0;background:none;font-size:25px}.cart-items{overflow:auto;flex:1;padding:15px 0}.cart-row{display:grid;grid-template-columns:75px 1fr auto;gap:13px;padding:13px 0;border-bottom:1px solid var(--line)}.cart-row img{width:75px;height:85px;object-fit:cover}.cart-row h4{font-size:12px;margin:3px 0 7px}.cart-row small{color:var(--muted)}.qty{display:flex;align-items:center;gap:10px;margin-top:10px}.qty button{width:23px;height:23px;border:1px solid var(--line);background:white}.remove{border:0;background:none;color:#8e625c;font-size:11px}.cart-bottom{border-top:1px solid var(--line);padding-top:18px}.total{display:flex;justify-content:space-between;font-weight:700;margin-bottom:16px}.cart-bottom .btn{width:100%}.hint{font-size:10px;color:var(--muted);line-height:1.5;margin-top:10px}
+    .modal{position:fixed;z-index:60;left:50%;top:50%;transform:translate(-50%,-46%) scale(.96);opacity:0;visibility:hidden;width:min(760px,92vw);background:var(--paper);display:grid;grid-template-columns:1fr 1fr;transition:.3s;max-height:90vh;overflow:auto}.modal.show{opacity:1;visibility:visible;transform:translate(-50%,-50%) scale(1)}.modal img{width:100%;height:100%;min-height:380px;object-fit:cover}.modal-info{padding:38px;display:flex;flex-direction:column;justify-content:center}.modal-info h3{font:600 30px "Playfair Display",serif;margin:10px 0}.modal-info p{color:var(--muted);font-size:13px;line-height:1.8}.modal-info .price{font-size:18px;margin:12px 0 25px}.modal-close{position:absolute;right:12px;top:10px;border:0;background:#fff;width:34px;height:34px;font-size:21px;z-index:2}
+    .toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:white;padding:13px 20px;font-size:11px;letter-spacing:.5px;z-index:90;opacity:0;transition:.3s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+    @keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    @media(max-width:900px){.navlinks{gap:15px}.navlinks a,.navlinks button{font-size:10px}.product-grid{grid-template-columns:repeat(2,1fr)}.photo{height:340px}.story{gap:35px}.footer-inner{grid-template-columns:2fr 1fr 1fr}}
+    @media(max-width:650px){.nav{height:68px;padding:0 17px}.logo{font-size:21px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:#fffdfa;padding:15px 22px 22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}.navlinks.open{display:flex}.navlinks a,.navlinks button{font-size:11px}.actions{gap:8px}.hero{min-height:560px;background-position:58% center}.hero-inner{padding:75px 22px}.hero h1{font-size:53px}.benefits{gap:10px}.benefits div{font-size:9px;line-height:1.5}.benefits strong{font-size:10px}.content{padding:70px 17px!important}.section-head{align-items:flex-start;flex-direction:column}.product-grid{gap:20px 12px}.photo{height:230px}.quick{opacity:1;transform:none;bottom:8px;left:8px;right:8px}.quick button{padding:10px;font-size:9px}.product-info h3{font-size:12px}.story{padding:65px 18px;grid-template-columns:1fr;gap:28px}.story-img{height:330px}.newsletter h2{font-size:31px}.footer-inner{grid-template-columns:1fr 1fr;gap:25px}.footer-brand{grid-column:1/-1}.copyright{gap:10px;flex-direction:column}.modal{grid-template-columns:1fr}.modal img{height:260px;min-height:0}.modal-info{padding:25px}.tabs{gap:6px}.tab{padding:9px 11px;font-size:9px}}
+  </style>
+</head>
+<body>
+  <div class="announcement">Complimentary islandwide delivery on orders over LKR 15,000</div>
+  <header>
+    <nav class="nav">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <a class="logo" href="#home">CI <span>ELEGANCE</span></a>
+      <div class="navlinks" id="navlinks">
+        <a href="#home">Home</a><a href="#shop">Shop</a><a href="#story">Our Story</a><a href="#contact">Contact</a>
+      </div>
+      <div class="actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+        <button class="icon-btn" id="wishlistBtn" aria-label="Wishlist">♡<span class="count" id="wishCount">0</span></button>
+        <button class="icon-btn" id="cartBtn" aria-label="Shopping bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span class="count" id="cartCount">0</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow">The art of carrying well</div>
+        <h1>Elegance in<br>every detail.</h1>
+        <p>Discover thoughtfully selected bags that bring together timeless design, everyday function and effortless confidence.</p>
+        <a href="#shop" class="btn light">Explore the collection <span>→</span></a>
+      </div>
+    </section>
+    <div class="benefits">
+      <div><strong>Curated collections</strong>Pieces chosen with care</div>
+      <div><strong>Islandwide delivery</strong>Across Sri Lanka</div>
+      <div><strong>Easy assistance</strong>Here when you need us</div>
+    </div>
+
+    <section class="content" id="shop">
+      <div class="section-head reveal"><div><div class="eyebrow">Find your everyday essential</div><h2>The collection</h2><p>Designed to complement every version of you.</p></div><p id="resultCount">Showing all pieces</p></div>
+      <div class="tabs reveal" id="tabs">
+        <button class="tab active" data-category="All">All bags</button>
+        <button class="tab" data-category="Women">Women's bags</button>
+        <button class="tab" data-category="Men">Men's bags</button>
+        <button class="tab" data-category="Backpacks">Backpacks</button>
+        <button class="tab" data-category="Travel">Travel bags</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <div class="story-wrap" id="story">
+      <section class="story">
+        <div class="story-img reveal"><img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=1000&q=85" alt="Elegant handbag detail"></div>
+        <div class="reveal"><div class="eyebrow">The CI ELEGANCE philosophy</div><h2>Style that moves<br>with you.</h2><p>We believe the right bag is more than an accessory. It is part of your everyday story — from busy mornings to memorable evenings. CI ELEGANCE brings together considered style and practical details, helping you find a piece that feels unmistakably yours.</p><a href="#shop" class="btn">Discover our bags →</a></div>
+      </section>
+    </div>
+    <section class="quote"><span>A little note from us</span><blockquote>“True style is found in the details you choose to carry.”</blockquote><span>CI ELEGANCE</span></section>
+    <section class="newsletter" id="contact"><div class="eyebrow">Stay in the know</div><h2>A little elegance in your inbox.</h2><p>Be the first to hear about new arrivals and special offers.</p><form class="signup" id="newsletterForm"><input type="email" placeholder="Your email address" required aria-label="Email address"><button type="submit">Subscribe</button></form></section>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand"><a class="logo" href="#home">CI <span>ELEGANCE</span></a><p>Thoughtfully selected bags for the way you live, work and explore. Carry your confidence, every day.</p></div>
+      <div class="footer-col"><h4>Explore</h4><a href="#shop">All bags</a><a href="#shop" data-footcat="Women">Women's bags</a><a href="#shop" data-footcat="Men">Men's bags</a><a href="#shop" data-footcat="Travel">Travel bags</a></div>
+      <div class="footer-col"><h4>Customer care</h4><a href="#contact">Contact us</a><a href="#contact">Delivery information</a><a href="#contact">Returns & exchanges</a></div>
+      <div class="footer-col"><h4>Connect</h4><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a><a href="#" id="footerWhatsApp">WhatsApp ↗</a></div>
+    </div>
+    <div class="copyright"><span>© <span id="year"></span> CI ELEGANCE. All rights reserved.</span><span>Made for the love of good design.</span></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="drawer-head"><h3>Your shopping bag</h3><button class="close" id="closeCart" aria-label="Close">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom"><div class="total"><span>Subtotal</span><span id="cartTotal">LKR 0</span></div><button class="btn" id="checkoutBtn">Order via WhatsApp →</button><p class="hint">Delivery fees, availability and payment details can be confirmed when you place your order.</p></div>
+  </aside>
+  <div class="modal" id="quickModal"><button class="modal-close" id="closeModal">×</button><img id="modalImage" src="" alt=""><div class="modal-info"><div class="eyebrow" id="modalCategory"></div><h3 id="modalName"></h3><p id="modalDesc"></p><div class="price" id="modalPrice"></div><button class="btn" id="modalAdd">Add to bag →</button></div></div>
+  <div class="toast" id="toast"></div>
+
+  <script>
+    // Replace these sample products, images and prices with your real inventory.
+    const products = [
+      {id:1,name:"The Everyday Tote",category:"Women",price:12500,tag:"Bestseller",desc:"A versatile everyday tote with a clean silhouette and room for your daily essentials.",image:"https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=85"},
+      {id:2,name:"The Classic Shoulder",category:"Women",price:14800,tag:"New",desc:"An elegant shoulder bag that transitions effortlessly from day to evening.",image:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=85"},
+      {id:3,name:"The City Backpack",category:"Backpacks",price:11200,tag:"Everyday",desc:"A practical, polished backpack designed for commutes, campus and city days.",image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=85"},
+      {id:4,name:"The Weekender",category:"Travel",price:18900,tag:"Travel edit",desc:"A spacious travel companion for quick getaways and weekend plans.",image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=85"},
+      {id:5,name:"The Minimal Crossbody",category:"Women",price:9800,tag:"Essential",desc:"A compact crossbody with a timeless profile for hands-free days.",image:"https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=800&q=85"},
+      {id:6,name:"The Urban Sling",category:"Men",price:8900,tag:"Popular",desc:"A streamlined sling bag that keeps your everyday essentials close.",image:"https://images.unsplash.com/photo-1622560480654-d96214fdc887?auto=format&fit=crop&w=800&q=85"},
+      {id:7,name:"The Work Brief",category:"Men",price:16500,tag:"Work edit",desc:"A smart, functional carry option for workdays and meetings.",image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=85"},
+      {id:8,name:"The Travel Backpack",category:"Backpacks",price:13900,tag:"Adventure",desc:"A comfortable and roomy backpack made for journeys near and far.",image:"https://images.unsplash.com/photo-1622560480654-d96214fdc887?auto=format&fit=crop&w=800&q=85"}
+    ];
+    // IMPORTANT: Set your WhatsApp number below in international format, without + or spaces.
+    const WHATSAPP_NUMBER = "94770000000"; // Replace with your business WhatsApp number.
+    let activeCategory="All", cart=[], wishlist=new Set(), currentProduct=null;
+    const $=s=>document.querySelector(s);
+    const money=n=>"LKR "+n.toLocaleString("en-LK");
+    function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
+    function renderProducts(){
+      const q=($("#searchInput")?.value||"").trim().toLowerCase();
+      const shown=products.filter(p=>(activeCategory==="All"||p.category===activeCategory)&&(p.name.toLowerCase().includes(q)||p.category.toLowerCase().includes(q)));
+      $("#productGrid").innerHTML=shown.length?shown.map((p,i)=>`<article class="product" style="animation-delay:${i*45}ms"><div class="photo"><img src="${p.image}" alt="${p.name}" loading="lazy"><span class="tag">${p.tag}</span><button class="heart ${wishlist.has(p.id)?"active":""}" data-wish="${p.id}" aria-label="Add to wishlist">${wishlist.has(p.id)?"♥":"♡"}</button><div class="quick"><button data-quick="${p.id}">Quick view</button></div></div><div class="product-info"><h3>${p.name}</h3><p>${p.category==="Women"?"Women's collection":p.category==="Men"?"Men's collection":p.category}</p><div class="price">${money(p.price)}</div></div></article>`).join(""):'<div class="empty">No bags found. Try another search or category.</div>';
+      $("#resultCount").textContent=`Showing ${shown.length} ${shown.length===1?"piece":"pieces"}`;
+    }
+    function setCategory(cat){activeCategory=cat;document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.category===cat));renderProducts()}
+    $("#tabs").addEventListener("click",e=>{const b=e.target.closest("[data-category]");if(b)setCategory(b.dataset.category)});
+    $("#productGrid").addEventListener("click",e=>{
+      const w=e.target.closest("[data-wish]");if(w){const id=+w.dataset.wish;wishlist.has(id)?wishlist.delete(id):wishlist.add(id);$("#wishCount").textContent=wishlist.size;renderProducts();toast(wishlist.has(id)?"Added to wishlist":"Removed from wishlist");return}
+      const q=e.target.closest("[data-quick]");if(q)openQuick(+q.dataset.quick);
+    });
+    function addToCart(id){const item=cart.find(x=>x.id===id);item?item.qty++:cart.push({id,qty:1});renderCart();toast("Added to your shopping bag")}
+    function renderCart(){
+      const count=cart.reduce((a,b)=>a+b.qty,0);$("#cartCount").textContent=count;
+      $("#cartItems").innerHTML=cart.length?cart.map(item=>{const p=products.find(x=>x.id===item.id);return `<div class="cart-row"><img src="${p.image}" alt="${p.name}"><div><h4>${p.name}</h4><small>${money(p.price)}</small><div class="qty"><button data-minus="${p.id}">−</button><span>${item.qty}</span><button data-plus="${p.id}">+</button></div></div><button class="remove" data-remove="${p.id}">Remove</button></div>`}).join(""):'<div class="empty">Your shopping bag is empty.</div>';
+      $("#cartTotal").textContent=money(cart.reduce((s,item)=>s+products.find(p=>p.id===item.id).price*item.qty,0));
+    }
+    $("#cartItems").addEventListener("click",e=>{const plus=e.target.closest("[data-plus]"),minus=e.target.closest("[data-minus]"),remove=e.target.closest("[data-remove]");const id=+(plus?.dataset.plus||minus?.dataset.minus||remove?.dataset.remove);if(!id)return;const item=cart.find(x=>x.id===id);if(plus)item.qty++;if(minus)item.qty--;if(remove||item.qty<=0)cart=cart.filter(x=>x.id!==id);renderCart()});
+    function openCart(){$("#overlay").classList.add("show");$("#cartDrawer").classList.add("show")}
+    function closePanels(){$("#overlay").classList.remove("show");$("#cartDrawer").classList.remove("show");$("#quickModal").classList.remove("show")}
+    $("#cartBtn").onclick=openCart;$("#closeCart").onclick=closePanels;$("#overlay").onclick=closePanels;
+    function openQuick(id){currentProduct=products.find(p=>p.id===id);$("#modalImage").src=currentProduct.image;$("#modalImage").alt=currentProduct.name;$("#modalCategory").textContent=currentProduct.category;$("#modalName").textContent=currentProduct.name;$("#modalDesc").textContent=currentProduct.desc;$("#modalPrice").textContent=money(currentProduct.price);$("#quickModal").classList.add("show");$("#overlay").classList.add("show")}
+    $("#closeModal").onclick=closePanels;$("#modalAdd").onclick=()=>{if(currentProduct)addToCart(currentProduct.id);closePanels()};
+    $("#checkoutBtn").onclick=()=>{if(!cart.length){toast("Your shopping bag is empty");return}const lines=cart.map(i=>{const p=products.find(x=>x.id===i.id);return `${p.name} x ${i.qty} — ${money(p.price*i.qty)}`});const total=cart.reduce((s,i)=>s+products.find(p=>p.id===i.id).price*i.qty,0);const msg=`Hello CI ELEGANCE! I would like to place an order:\n\n${lines.join("\n")}\n\nSubtotal: ${money(total)}\n\nPlease confirm availability, delivery fee and payment details.`;window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank")};
+    $("#searchBtn").onclick=()=>{let input=$("#searchInput");if(!input){const tabs=$("#tabs");input=document.createElement("input");input.id="searchInput";input.placeholder="Search bags...";input.style.cssText="width:100%;padding:13px 15px;border:1px solid var(--line);margin:0 0 20px;outline:none";tabs.after(input);input.addEventListener("input",renderProducts)}input.focus();document.querySelector("#shop").scrollIntoView({behavior:"smooth"})};
+    $("#wishlistBtn").onclick=()=>{activeCategory="All";document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.category==="All"));const ids=[...wishlist];$("#productGrid").innerHTML=ids.length?ids.map(id=>{const p=products.find(x=>x.id===id);return `<article class="product"><div class="photo"><img src="${p.image}" alt="${p.name}"><button class="heart active" data-wish="${p.id}">♥</button><div class="quick"><button data-quick="${p.id}">Quick view</button></div></div><div class="product-info"><h3>${p.name}</h3><div class="price">${money(p.price)}</div></div></article>`}).join(""):'<div class="empty">Your wishlist is empty. Tap the heart on a bag you love.</div>';$("#resultCount").textContent=`${ids.length} wishlist items`;$("#shop").scrollIntoView({behavior:"smooth"})};
+    $("#menuBtn").onclick=()=>$("#navlinks").classList.toggle("open");$("#navlinks").querySelectorAll("a").forEach(a=>a.onclick=()=>$("#navlinks").classList.remove("open"));
+    document.querySelectorAll("[data-footcat]").forEach(a=>a.onclick=()=>setCategory(a.dataset.footcat));
+    $("#newsletterForm").onsubmit=e=>{e.preventDefault();toast("Thank you for subscribing! Connect a mailing service to collect emails.");e.target.reset()};
+    $("#footerWhatsApp").href=`https://wa.me/${WHATSAPP_NUMBER}`;
+    $("#year").textContent=new Date().getFullYear();renderProducts();renderCart();
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+    document.addEventListener("keydown",e=>{if(e.key==="Escape")closePanels()});
+  </script>
+</body>
+</html>
